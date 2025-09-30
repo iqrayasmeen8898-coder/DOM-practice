@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box" name="jsdiv">This is div</div>
+    <p class="para">its paragraph</p> 
+     <table id="table">
+        <tr>
+          <td>one</td><td>two</td>
+        </tr>
+        <tr>
+          <td>three</td><td>four</td>
+        </tr>
+      </table> 
+      <a href="http://example.com/file.zip">...</a>
+<a href="http://ya.ru">...</a>
+<a href="https://www.pinterest.com/"></a>
+<a href="https://www.google.com/"></a>
+
+      
+      <!-- <script>
+        // get td with "two" (first row, second column)
+        let td = table.rows[0].cells[1];
+        td.style.backgroundColor = "red"; // highlight it
+      </script> -->
+    <script src="dom2.js">
+        //   let td = table.rows[3].cells[1];
+        // td.style.backgroundColor = "red"; 
+        for (let elem of document.body.children) {
+    if (elem.matches('a[href$="zip"]')) {
+      alert("The archive reference: " + elem.href );
+    }
+  }
+    </script>
+</body>
+</html>
